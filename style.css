@@ -1050,3 +1050,57 @@ body > nav a {
   margin-top: -12px;
 }
 .buy-row .explore-link { font-size: .95rem; }
+/* ===== Hero book shelf with Bookvault buy buttons (Dec 2026) ===== */
+.hero-shelf {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin: 4px 0 14px;
+}
+.hero-book {
+  width: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.hero-book-label {
+  margin: 0 0 8px;
+  font-size: .85rem;
+  font-weight: 600;
+  letter-spacing: .03em;
+  color: #f3e3b5;
+  text-shadow: 0 1px 5px rgba(0,0,0,.6);
+  min-height: 1.4em;
+}
+.hero-book img {
+  display: block;
+  width: 150px;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 2px;
+  box-shadow: 0 8px 22px rgba(0,0,0,.55);
+}
+.hero-book-buy {
+  width: 100%;
+  margin-top: 12px;
+  padding: 10px 8px;
+  font-size: .95rem;
+  text-align: center;
+  color: #f5efe3;
+}
+.hero-book-amazon {
+  margin-top: 8px;
+  color: #f5efe3;
+  font-size: .9rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-shadow: 0 1px 4px rgba(0,0,0,.6);
+}
+.hero-book-amazon:hover,
+.hero-book-amazon:focus { color: #f3e3b5; }
+@media (max-width: 560px) {
+  .hero-shelf { gap: 18px; justify-content: flex-start; }
+  .hero-book, .hero-book img { width: 132px; }
+}
