@@ -1,0 +1,6 @@
+# Search engines and AI assistants are welcome to read this site.
+User-agent: *
+Allow: /
+Disallow: /thank-you.html
+
+Sitemap: https://mcwiddowson.com/sitemap.xml
