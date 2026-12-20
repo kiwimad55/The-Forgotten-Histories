@@ -1105,3 +1105,15 @@ body > nav a {
   .hero-shelf { gap: 18px; justify-content: flex-start; }
   .hero-book, .hero-book img { width: 132px; }
 }
+/* Bookplate line under the books (Dec 2026) */
+.bookplate-line {
+  text-align: center;
+  margin: 34px auto 0;
+  font-size: 1.15rem;
+  color: #243d29;
+}
+.bookplate-line a {
+  color: #8b1e1e;
+  font-weight: 600;
+  text-underline-offset: 3px;
+}
