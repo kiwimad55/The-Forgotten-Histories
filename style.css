@@ -1127,3 +1127,7 @@ body > nav a {
   font-weight: 600;
   text-underline-offset: 3px;
 }
+.hero-bookplate a:link,
+.hero-bookplate a:visited { color: #f3e3b5; }
+.bookplate-line a:link,
+.bookplate-line a:visited { color: #8b1e1e; }
