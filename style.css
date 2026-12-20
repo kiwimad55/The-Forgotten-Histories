@@ -1117,3 +1117,13 @@ body > nav a {
   font-weight: 600;
   text-underline-offset: 3px;
 }
+.hero-content > p.hero-bookplate {
+  margin: -16px 0 24px;
+  font-size: 1rem;
+  color: #f5efe3;
+}
+.hero-bookplate a {
+  color: #f3e3b5;
+  font-weight: 600;
+  text-underline-offset: 3px;
+}
