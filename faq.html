@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Questions and Answers | M. C. Widdowson</title>
+  <meta name="description" content="Questions and answers about The Forgotten Histories by M. C. Widdowson: the true story behind The Truth of Sheemore and The Theft of Truth, reading order and where to buy.">
+  <style>
+    :root {
+      --cream: #f4efe4;
+      --cream-deep: #e8dfcf;
+      --ink: #28251f;
+      --green: #183f35;
+      --green-soft: #49665d;
+      --gold: #a48856;
+      --white: #fffdf8;
+      --shadow: 0 20px 45px rgba(41, 35, 25, 0.16);
+      --serif: Georgia, "Times New Roman", serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: var(--serif);
+      line-height: 1.65;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .site-header {
+      min-height: 82px;
+      padding: 0 6vw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+      border-bottom: 1px solid rgba(24, 63, 53, 0.16);
+      background: rgba(244, 239, 228, 0.96);
+    }
+
+    .brand {
+      color: var(--green);
+      text-decoration: none;
+      font-size: 1rem;
+      letter-spacing: 0.17em;
+      text-transform: uppercase;
+    }
+
+    .site-nav {
+      display: flex;
+      gap: 2rem;
+      font-size: 0.82rem;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+    }
+
+    .site-nav a {
+      text-decoration: none;
+    }
+
+    .site-nav a:hover,
+    .site-nav a:focus {
+      color: var(--gold);
+    }
+
+    .page-heading {
+      padding: 5rem 6vw 4rem;
+      text-align: center;
+      background: var(--cream-deep);
+    }
+
+    .eyebrow {
+      margin: 0 0 1rem;
+      color: var(--gold);
+      font-size: 0.78rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      color: var(--green);
+      font-size: clamp(3rem, 7vw, 5.5rem);
+      font-weight: 400;
+      line-height: 1;
+    }
+
+    .intro {
+      max-width: 720px;
+      margin: 1.5rem auto 0;
+      color: var(--green-soft);
+      font-size: 1.25rem;
+      font-style: italic;
+    }
+
+    .profiles {
+      padding: 5rem 6vw;
+    }
+
+    .profile {
+      width: min(1120px, 100%);
+      margin: 0 auto 6rem;
+      display: grid;
+      grid-template-columns: minmax(280px, 0.9fr) minmax(360px, 1.1fr);
+      gap: clamp(3rem, 7vw, 6rem);
+      align-items: center;
+    }
+
+    .profile.reverse .portrait {
+      order: 2;
+    }
+
+    .profile.reverse .biography {
+      order: 1;
+    }
+
+    .portrait img {
+      width: 100%;
+      max-height: 720px;
+      object-fit: cover;
+      object-position: top center;
+      background: var(--cream-deep);
+      border: 1px solid rgba(24, 63, 53, 0.18);
+      box-shadow: var(--shadow);
+    }
+
+    .caption {
+      margin: 1rem 0 0;
+      color: var(--green-soft);
+      font-size: 0.95rem;
+      font-style: italic;
+      text-align: center;
+    }
+
+    .profile-label {
+      margin: 0 0 0.8rem;
+      color: var(--gold);
+      font-size: 0.78rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      margin: 0 0 1.5rem;
+      color: var(--green);
+      font-size: clamp(2.4rem, 5vw, 4rem);
+      font-weight: 400;
+      line-height: 1.1;
+    }
+
+    .biography p {
+      margin: 0 0 1.25rem;
+      font-size: 1.12rem;
+    }
+
+    blockquote {
+      margin: 2rem 0 0;
+      padding: 1.5rem 1.75rem;
+      border-top: 1px solid var(--gold);
+      border-bottom: 1px solid var(--gold);
+      color: var(--green);
+      font-size: 1.25rem;
+      font-style: italic;
+    }
+
+    .return-link {
+      padding: 0 6vw 5rem;
+      text-align: center;
+    }
+
+    .return-link a {
+      display: inline-block;
+      padding: 0.9rem 1.4rem;
+      border: 1px solid var(--green);
+      color: var(--green);
+      text-decoration: none;
+      font-size: 0.82rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .return-link a:hover,
+    .return-link a:focus {
+      background: var(--green);
+      color: var(--white);
+    }
+
+    @media (max-width: 800px) {
+      .site-header {
+        flex-direction: column;
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+      }
+
+      .site-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+      }
+
+      .profile {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .profile.reverse .portrait,
+      .profile.reverse .biography {
+        order: initial;
+      }
+
+      .portrait {
+        max-width: 520px;
+        margin: 0 auto;
+      }
+    }
+  
+    .faq { width: min(820px, 100%); margin: 0 auto; padding: 4rem 6vw 3rem; }
+    .faq-group { margin: 0 0 3.5rem; }
+    .faq-group h2 { font-size: clamp(2rem, 4vw, 2.8rem); padding-bottom: 0.6rem; border-bottom: 1px solid var(--gold); }
+    .faq-item { margin: 0 0 2.2rem; }
+    .faq-item h3 { margin: 0 0 0.6rem; color: var(--green); font-size: 1.35rem; font-weight: 400; line-height: 1.3; }
+    .faq-item p { margin: 0 0 0.9rem; font-size: 1.12rem; }
+    .faq-item a { color: var(--green); }
+    .faq-item a:visited { color: var(--green); }
+  </style>
+  <!-- Search and sharing details -->
+  <link rel="canonical" href="https://mcwiddowson.com/faq.html">
+  <meta property="og:site_name" content="The Forgotten Histories by M. C. Widdowson">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Questions and Answers | M. C. Widdowson">
+  <meta property="og:description" content="Questions and answers about The Forgotten Histories by M. C. Widdowson: the true story behind The Truth of Sheemore and The Theft of Truth, reading order and where to buy.">
+  <meta property="og:url" content="https://mcwiddowson.com/faq.html">
+  <meta property="og:image" content="https://mcwiddowson.com/images/share-home.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Questions and Answers | M. C. Widdowson">
+  <meta name="twitter:description" content="Questions and answers about The Forgotten Histories by M. C. Widdowson: the true story behind The Truth of Sheemore and The Theft of Truth, reading order and where to buy.">
+  <meta name="twitter:image" content="https://mcwiddowson.com/images/share-home.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is The Truth of Sheemore based on a true story?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The Truth of Sheemore is inspired by a real eighteenth-century Irish murder case. On 16 October 1786, George Nugent Reynolds was fatally shot on Sheemore Hill in County Leitrim. The attorney Robert Keon was convicted of his murder in Dublin in 1787 and executed on 20 February 1788. The novel draws on the surviving court testimony, newspaper reports, family history and the landscape of County Leitrim. It looks beyond the verdict and asks how much of the truth was ever heard."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happened on Sheemore Hill in 1786?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On the morning of 16 October 1786, George Nugent Reynolds was shot on Sheemore Hill, near Carrick-on-Shannon in County Leitrim. Robert Keon, a local attorney, was tried for his murder in Dublin, convicted and hanged at Newgate Prison in February 1788. Walk Sheemore Hill and Inside the Archive explore the place and the surviving records."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who was Robert Keon?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Robert Keon was an Irish attorney, one of five brothers, admitted as an attorney of His Majesty's Court of Exchequer in 1759. He lived at Moreagh House on the Newbrook estate in County Leitrim and practised in Carrick-on-Shannon. He was married to Bridget Kelly, and they had a son, William. Robert Keon is a real figure from the author's own family history: the brother of a direct ancestor. Meet Robert Keon."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is The Theft of Truth based on real people?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The Theft of Truth is inspired by the author's own ancestors. It begins in Ireland in 1819, when William Irwin Keon was transported to New South Wales for theft, and follows his wife Catherine's fight for her children's inheritance, and the court battle over the family estates that followed. Surviving letters, petitions and court records lie behind the story. See some of the original documents."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much of the books is fact and how much is fiction?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Each novel begins with real people, real places and surviving historical records: court reports, newspapers, petitions, letters and family photographs. Where the record falls silent, the story is carefully reconstructed from the evidence that remains. Conversations, private thoughts and some characters are imagined."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who is Maud Wright?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Maud Wright is the present-day researcher in The Forgotten Histories. She searches letters, petitions and court records to piece together her family's past, and through her the reader follows the evidence as it comes to light."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to read The Forgotten Histories in order?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Each novel is a standalone story and can be read on its own. If you would like to read them in order of publication, start with The Truth of Sheemore (Book One), then The Theft of Truth (Book Two)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the third book?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Book Three, Where Truth Lies, is in preparation. Set in Victorian Ireland, it follows families struck by disaster, and one woman banished from her home and her long road to redemption. Join the newsletter to hear when it is published."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where are the novels set?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mainly in Ireland: County Leitrim, County Roscommon and Dublin. The Theft of Truth also follows a convict to colonial New South Wales, Australia."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What kind of books are these?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Irish historical fiction based on real events and real family history. Readers who enjoy true crime, courtroom drama, family sagas and genealogy will find a good deal to enjoy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are the books good for reading groups?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Free reading group questions for The Truth of Sheemore can be downloaded as a PDF."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where can I buy the books?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Paperbacks can be bought direct from this website, printed to order and posted worldwide, with delivery shown at checkout. Both books are also available in paperback and Kindle on Amazon in every country: The Truth of Sheemore and The Theft of Truth."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I get a signed copy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Readers can request a personalised signed bookplate for their copy, either free by email or hand-signed by post for the cost of postage. Request a signed bookplate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who is M. C. Widdowson?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "M. C. Widdowson writes historical fiction rooted in more than thirty years of family history research, following forgotten lives through archives, letters, court records and old photographs. The Forgotten Histories began when a family photograph album, rescued from a church jumble sale, revealed a family name that led to the Sheemore case. The Photograph Album tells the story."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I contact the author?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "By email at widdowson.mad@icloud.com, or through Facebook and Instagram. Booksellers, libraries and book groups are welcome to get in touch."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">M. C. Widdowson</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#books">Books</a>
+      <a href="index.html#about">About</a>
+      <a href="faq.html">Questions</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-heading">
+      <p class="eyebrow">The Forgotten Histories</p>
+      <h1>Questions and Answers</h1>
+      <p class="intro">The true stories behind the novels, the order to read them in, and where to find them.</p>
+    </section>
+    <section class="faq">
+      <div class="faq-group">
+        <h2>The books</h2>
+        <article class="faq-item">
+          <h3>Is The Truth of Sheemore based on a true story?</h3>
+          <p>Yes. <em>The Truth of Sheemore</em> is inspired by a real eighteenth-century Irish murder case. On 16 October 1786, George Nugent Reynolds was fatally shot on Sheemore Hill in County Leitrim. The attorney Robert Keon was convicted of his murder in Dublin in 1787 and executed on 20 February 1788.</p>
+          <p>The novel draws on the surviving court testimony, newspaper reports, family history and the landscape of County Leitrim. It looks beyond the verdict and asks how much of the truth was ever heard.</p>
+        </article>
+        <article class="faq-item">
+          <h3>What happened on Sheemore Hill in 1786?</h3>
+          <p>On the morning of 16 October 1786, George Nugent Reynolds was shot on Sheemore Hill, near Carrick-on-Shannon in County Leitrim. Robert Keon, a local attorney, was tried for his murder in Dublin, convicted and hanged at Newgate Prison in February 1788.</p>
+          <p><a href="sheemore-hill.html">Walk Sheemore Hill</a> and <a href="archive.html">Inside the Archive</a> explore the place and the surviving records.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Who was Robert Keon?</h3>
+          <p>Robert Keon was an Irish attorney, one of five brothers, admitted as an attorney of His Majesty's Court of Exchequer in 1759. He lived at Moreagh House on the Newbrook estate in County Leitrim and practised in Carrick-on-Shannon. He was married to Bridget Kelly, and they had a son, William.</p>
+          <p>Robert Keon is a real figure from the author's own family history: the brother of a direct ancestor. <a href="robert-keon.html">Meet Robert Keon</a>.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Is The Theft of Truth based on real people?</h3>
+          <p>Yes. <em>The Theft of Truth</em> is inspired by the author's own ancestors. It begins in Ireland in 1819, when William Irwin Keon was transported to New South Wales for theft, and follows his wife Catherine's fight for her children's inheritance, and the court battle over the family estates that followed.</p>
+          <p>Surviving letters, petitions and court records lie behind the story. <a href="theft-documents.html">See some of the original documents</a>.</p>
+        </article>
+        <article class="faq-item">
+          <h3>How much of the books is fact and how much is fiction?</h3>
+          <p>Each novel begins with real people, real places and surviving historical records: court reports, newspapers, petitions, letters and family photographs. Where the record falls silent, the story is carefully reconstructed from the evidence that remains. Conversations, private thoughts and some characters are imagined.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Who is Maud Wright?</h3>
+          <p>Maud Wright is the present-day researcher in The Forgotten Histories. She searches letters, petitions and court records to piece together her family's past, and through her the reader follows the evidence as it comes to light.</p>
+        </article>
+      </div>
+      <div class="faq-group">
+        <h2>Reading the series</h2>
+        <article class="faq-item">
+          <h3>Do I need to read The Forgotten Histories in order?</h3>
+          <p>No. Each novel is a standalone story and can be read on its own. If you would like to read them in order of publication, start with <a href="sheemore.html">The Truth of Sheemore</a> (Book One), then <a href="theft-of-truth.html">The Theft of Truth</a> (Book Two).</p>
+        </article>
+        <article class="faq-item">
+          <h3>What is the third book?</h3>
+          <p>Book Three, <em>Where Truth Lies</em>, is in preparation. Set in Victorian Ireland, it follows families struck by disaster, and one woman banished from her home and her long road to redemption. <a href="index.html#newsletter">Join the newsletter</a> to hear when it is published.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Where are the novels set?</h3>
+          <p>Mainly in Ireland: County Leitrim, County Roscommon and Dublin. <em>The Theft of Truth</em> also follows a convict to colonial New South Wales, Australia.</p>
+        </article>
+        <article class="faq-item">
+          <h3>What kind of books are these?</h3>
+          <p>Irish historical fiction based on real events and real family history. Readers who enjoy true crime, courtroom drama, family sagas and genealogy will find a good deal to enjoy.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Are the books good for reading groups?</h3>
+          <p>Yes. Free <a href="Sheemore_Reading_Group_Questions.pdf">reading group questions for The Truth of Sheemore</a> can be downloaded as a PDF.</p>
+        </article>
+      </div>
+      <div class="faq-group">
+        <h2>Buying the books</h2>
+        <article class="faq-item">
+          <h3>Where can I buy the books?</h3>
+          <p>Paperbacks can be bought direct from this website, printed to order and posted worldwide, with delivery shown at checkout. Both books are also available in paperback and Kindle on Amazon in every country: <a href="https://books2read.com/u/Or1ON0">The Truth of Sheemore</a> and <a href="https://books2read.com/u/6QyEWW">The Theft of Truth</a>.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Can I get a signed copy?</h3>
+          <p>Readers can request a personalised signed bookplate for their copy, either free by email or hand-signed by post for the cost of postage. <a href="bookplates.html">Request a signed bookplate</a>.</p>
+        </article>
+      </div>
+      <div class="faq-group">
+        <h2>About the author</h2>
+        <article class="faq-item">
+          <h3>Who is M. C. Widdowson?</h3>
+          <p>M. C. Widdowson writes historical fiction rooted in more than thirty years of family history research, following forgotten lives through archives, letters, court records and old photographs. The Forgotten Histories began when a family photograph album, rescued from a church jumble sale, revealed a family name that led to the Sheemore case. <a href="photograph-album.html">The Photograph Album</a> tells the story.</p>
+        </article>
+        <article class="faq-item">
+          <h3>How can I contact the author?</h3>
+          <p>By email at <a href="mailto:widdowson.mad@icloud.com">widdowson.mad@icloud.com</a>, or through Facebook and Instagram. Booksellers, libraries and book groups are welcome to get in touch.</p>
+        </article>
+      </div>
+    </section>
+    <div class="return-link">
+      <a href="index.html">Return to the home page</a>
+    </div>
+  </main>
+  <script data-goatcounter="https://mcwiddowson.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
