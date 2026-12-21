@@ -1131,3 +1131,8 @@ body > nav a {
 .hero-bookplate a:visited { color: #f3e3b5; }
 .bookplate-line a:link,
 .bookplate-line a:visited { color: #8b1e1e; }
+
+footer a,
+footer a:visited {
+  color: #ece8de;
+}
