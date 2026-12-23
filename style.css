@@ -22,7 +22,7 @@ body {
   color: #fffdf7;
   background:
     linear-gradient(rgba(22, 25, 20, .29), rgba(22, 25, 20, .36)),
-    url("sheemore-hero.jpg") center 44% / cover no-repeat;
+    url("sheemore-hero.jpg") right 44% / cover no-repeat;
 }
 
 nav {
@@ -1135,4 +1135,9 @@ body > nav a {
 footer a,
 footer a:visited {
   color: #ece8de;
+}
+
+/* Hero photo: whole horse in view on wide screens; hill view only on narrow ones, so the horse never sits behind the text (Dec 2026) */
+@media (max-width: 900px) {
+  .hero { background-position: center, center 44%; }
 }
